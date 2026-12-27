@@ -1,0 +1,22 @@
+{
+  "sourceLanguage": "uk",
+  "strings": {
+    "CFBundleDisplayName": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cat Breeds"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Породи котів"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}
